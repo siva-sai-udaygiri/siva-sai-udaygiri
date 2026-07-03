@@ -1,6 +1,6 @@
 # Hi, I’m Siva Sai Udayagiri 👋
 
-I’m a Full Stack Java Engineer with 5+ years of experience building backend-heavy web applications using Java, Spring Boot, REST APIs, SQL, AWS, React, and Angular.
+I’m a Full Stack Engineer with 5+ years of experience building backend-heavy web applications using Java, Python, Go, Spring Boot, REST APIs, SQL, AWS, React, and Angular.
 
 I earned my Master’s degree in Computer Science from the University of Dayton and have hands-on experience building full-stack applications with clean API design, database integration, cloud services, and modern frontend frameworks.
 
@@ -10,13 +10,17 @@ I’m focused on backend engineering, full-stack application development, cloud-
 
 ## Technical Skills
 
+### Programming Languages
+
+Java, Python, Go, TypeScript, JavaScript, SQL
+
 ### Backend
 
-Java, Spring Boot, Spring Web, Spring Data JPA, Hibernate, REST APIs, Maven, JUnit, Mockito
+Spring Boot, Spring Web, Spring Data JPA, Hibernate, REST APIs, Maven, JUnit, Mockito
 
 ### Frontend
 
-React, TypeScript, Angular, Angular Router, Reactive Forms, HTML, CSS, SCSS
+React, Angular, TypeScript, Angular Router, Reactive Forms, HTML, CSS, SCSS
 
 ### Database
 
@@ -35,13 +39,13 @@ Git, GitHub, IntelliJ IDEA, Postman, Maven, Jenkins, GitHub Actions
 ## Education
 
 * Master’s degree in Computer Science, University of Dayton
-* Bachelor’s degree in Computer Science, J.N.T.U.H.
+* Bachelor’s degree in Computer Science, Jawaharlal Nehru Technological University Hyderabad (JNTUH)
 
 ---
 
 ## Current Focus
 
-* Advanced Java and Spring Boot development
+* Backend development with Java, Python, Go, and Spring Boot
 * Full-stack application architecture
 * AWS cloud services
 * React and Angular frontend development

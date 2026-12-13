@@ -10,7 +10,7 @@ I hold a Master's degree in Computer Science from the University of Dayton and f
 
 ### Java and Backend Engineering
 
-Java, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, Spring WebClient, REST APIs, GraphQL, gRPC, Protocol Buffers, Maven
+Java, Spring Boot, Spring Security, Spring MVC, Spring Data JPA, Hibernate, Spring WebClient, REST APIs, GraphQL, gRPC, Protocol Buffers, Maven
 
 ### Microservices and Distributed Systems
 
